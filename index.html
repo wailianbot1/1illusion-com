@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BepInEx 安装报错对照：常见提示、原因与处理方式</title>
+<meta name="description" content="整理 Illusion 系列游戏安装 BepInEx 时的常见报错提示、可能原因与对应处理办法，并讲解 HF Patch 的作用。">
+<link rel="canonical" href="https://wailianbot1.github.io/1illusion-com/">
+<meta property="og:title" content="BepInEx 安装报错对照：常见提示、原因与处理方式">
+<meta property="og:description" content="整理 Illusion 系列游戏安装 BepInEx 时的常见报错提示、可能原因与对应处理办法，并讲解 HF Patch 的作用。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://wailianbot1.github.io/1illusion-com/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "BepInEx 安装报错对照：常见提示、原因与处理方式", "description": "整理 Illusion 系列游戏安装 BepInEx 时的常见报错提示、可能原因与对应处理办法，并讲解 HF Patch 的作用。", "inLanguage": "zh-CN", "mainEntityOfPage": "https://wailianbot1.github.io/1illusion-com/", "author": {"@type": "Organization", "name": "游戏资料笔记"}, "datePublished": "2026-12-09"}</script>
+<style>
+body{margin:0;background:#fcf3f7;color:#222;font:16px/1.85 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 20px 60px;background:#fff;min-height:100vh;box-shadow:0 0 20px rgba(0,0,0,.05)}
+h1{font-size:1.6rem;line-height:1.4;color:#9d2f5a;margin:.4em 0 .6em}
+h2{font-size:1.2rem;border-left:4px solid #9d2f5a;padding-left:10px;margin:1.6em 0 .6em}
+a{color:#9d2f5a} table{border-collapse:collapse;width:100%;margin:1em 0} th,td{border:1px solid #ddd;padding:8px 10px;text-align:left} th{background:#fcf3f7}
+dt{font-weight:bold;margin-top:.8em} dd{margin:.2em 0 0 1em}
+.nav{font-size:.9rem;color:#777} footer{margin-top:2.5em;padding-top:1em;border-top:1px solid #eee;font-size:.85rem;color:#777}
+</style>
+</head>
+<body>
+<main>
+<div class="nav"><a href="https://wailianbot1.github.io/">资料笔记目录</a> › 游戏资料</div>
+<article>
+<h1>BepInEx 报错对照表</h1>
+<p>BepInEx 几乎是所有 Illusion 系列插件的基础。它装不好，后面所有的汉化、增强都无从谈起。这篇文章把常见报错整理成对照表，方便你对症下药。</p>
+<h2>先理解它在做什么</h2>
+<p>BepInEx 会在游戏启动时注入并加载插件。因此它的版本必须与游戏所用的引擎版本相匹配，放置位置也必须正确——通常是游戏根目录，而不是子目录。</p>
+<h2>报错对照</h2>
+<table><thead><tr><th>现象</th><th>可能原因</th><th>处理</th></tr></thead><tbody><tr><td>没有生成日志</td><td>文件位置错误</td><td>核对是否放在游戏根目录</td></tr><tr><td>启动后立刻退出</td><td>版本不匹配</td><td>更换对应版本</td></tr><tr><td>插件不生效</td><td>缺少前置</td><td>检查依赖插件</td></tr><tr><td>部分功能异常</td><td>插件冲突</td><td>二分法排查</td></tr></tbody></table>
+<h2>HF Patch 是什么</h2>
+<p>HF Patch 是社区维护的一个补丁集合，用于修复问题、补全内容并整合常用功能。它与 BepInEx 是配合关系，安装顺序一般是先补丁，后加载器与插件，具体以说明文档为准。</p>
+<h2>安装的好习惯</h2>
+<ul><li>先在新目录里试装。</li><li>一次只装一个组件。</li><li>每装完一步就启动验证。</li></ul>
+<h2>什么时候该重装</h2>
+<p>如果你无法确定当前目录里混入了哪些旧文件，直接新建目录重装，往往比反复修补更省时间。</p>
+<p>完整的报错说明见 <a href="https://1illusion.com/guides/bepinex-anzhuang-baocuo.html">BepInEx 报错指南</a>，资源站主页在 <a href="https://1illusion.com/">I社游戏中文资源站</a>，更多资料集合请见 <a href="https://illusiong.com/">illusiong.com</a>。</p>
+<h2>补充：日志是朋友</h2>
+<p>遇到问题别急着重装。打开日志文件，花几分钟看一看最后的报错，往往能直接指出症结。养成先看日志的习惯，你会很快从「碰运气」升级为「有依据地排查」。</p>
+</article>
+<footer>本页为玩家整理的游戏资料笔记，内容仅供参考，更新于 2026-12-09。 <a href="https://wailianbot1.github.io/">返回目录</a></footer>
+</main>
+</body>
+</html>
