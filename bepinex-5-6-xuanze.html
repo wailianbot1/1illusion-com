@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BepInEx 5 和 6 怎么选：看懂版本区别再动手</title>
+<meta name="description" content="BepInEx 5 和 6 怎么选：看懂版本区别再动手">
+<link rel="canonical" href="https://wailianbot1.github.io/1illusion-com/bepinex-5-6-xuanze.html">
+<meta name="robots" content="index, follow">
+<style>body{margin:0 auto;max-width:820px;padding:16px;background:#f6f8fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}a{color:#1f5fbf}</style>
+</head>
+<body>
+<p><a href="https://wailianbot1.github.io/1illusion-com/">资料笔记</a></p>
+<h1>BepInEx 5 和 6 怎么选：看懂版本区别再动手</h1>
+<p>给 HS2、AI 少女、Room Girl 这类 Unity 游戏装 MOD 时，几乎都会先装 BepInEx 插件框架。下载时经常看到 5.x 和 6.x 两个版本，还有 x86、x64 的区分，新手很容易选错。这篇把选择时要看的几个点整理出来。</p>
+<h2>一、先弄清 BepInEx 是什么</h2>
+<p>BepInEx 是一个用于 Unity 游戏的插件加载框架。游戏启动时，它先于游戏逻辑运行，把 plugins 目录里的插件加载进来，MOD 的功能就是通过这些插件实现的。它还会生成配置文件和日志，方便排查问题。更基础的介绍见 <a href="https://1illusion.com/guides/bepinex-shi-shenme.html?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=1illusion-bepinex">BepInEx 是什么</a>。</p>
+<h2>二、5.x 和 6.x 的主要区别</h2>
+<p>5.x 是使用时间最长的版本，很多插件和整合包都是围绕它制作的。6.x 是后续版本，增加了对更多 Unity 运行方式的支持，配置文件的位置和写法也有一些变化。两者的插件不一定通用：为 5.x 写的插件放到 6.x 下可能无法加载，反过来也一样。</p>
+<h2>三、怎么判断该用哪个版本</h2>
+<p>最可靠的办法是看你要装的插件或整合包的说明。说明里写了需要哪个版本，就按说明来。如果没有说明，可以参考同系列玩家常用的版本，但最终以实际能否加载为准。</p>
+<p>另一个判断依据是游戏的 Unity 运行方式。Unity 游戏分为 Mono 和 IL2CPP 两种编译方式，可以从游戏目录的结构大致判断：有 Managed 文件夹的一般是 Mono，有 GameAssembly.dll 的一般是 IL2CPP。不同运行方式对应的框架包不同，下载时要选对。</p>
+<h2>四、x86 和 x64 怎么选</h2>
+<p>这取决于游戏本身是 32 位还是 64 位。可以在游戏的任务管理器进程里查看，或者看游戏主程序的属性。框架位数和游戏位数不一致时，框架通常无法正常加载。</p>
+<h2>五、装好后怎么确认成功</h2>
+<p>启动一次游戏，看游戏目录是否生成了 BepInEx 文件夹，里面是否有 LogOutput.log。日志里如果写着框架版本和加载的插件数量，说明框架已经工作。如果插件没有加载，可以在日志中搜索报错信息。</p>
+<h2>六、版本选错的常见表现</h2>
+<p>框架文件夹没有生成、游戏能启动但插件全部不生效、日志里出现版本相关的错误，都可能是版本或位数选错。这时先删掉或移走框架文件，换成对应版本再试，不要在错误版本上反复覆盖。</p>
+<h2>升级或更换版本时注意</h2>
+<p>如果原来用的是 5.x，想换成 6.x，建议先把原来的 BepInEx 文件夹和 plugins 里的插件备份一份，再换新版本。换完后逐个确认常用插件是否还能加载，发现某个插件不兼容，就回到备份的版本，或者找该插件对应新版本的更新。配置文件在两个版本之间的位置可能不同，换版本后原来的设置不一定会自动沿用，需要重新检查一遍。</p>
+<h2>小结</h2>
+<p>选 BepInEx 版本，先看插件说明，再看游戏的运行方式和位数，装好后用日志确认。更完整的对照说明在 <a href="https://1illusion.com/guides/bepinex-5-6-xuanze.html?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=1illusion-bepinex">BepInEx 5 和 6 怎么选</a>。如果 MOD 装好后加载不出来，可以按 <a href="https://1illusion.com/guides/hs2-mod-jiazai-bu-chulai.html?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=1illusion-bepinex">HS2 MOD 加载不出来</a> 的顺序排查。</p>
+<p>想找整合好的资源和玩家交流，可以去 <a href="https://illusiong.com/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=1illusion-bepinex">illusiong.com</a> 看看。</p>
+<p>说明：本文与 ILLUSION、ILLGAMES 无隶属关系。以上游戏只能在电脑（Windows）上玩，没有手机版。</p>
+</body>
+</html>
